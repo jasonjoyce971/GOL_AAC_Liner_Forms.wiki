@@ -14,4 +14,4 @@ Data Transfer and CAS Assistant Systems:
 
 The Data Transfer System allows clients to talk to each other allowing the JTAC/FAC to send tasks to the pilot like a SADL system. This works in direct conjunction with the CAS Assistant which helps the pilot manage his payload but also keeps the JTAC/FAC appraised of the assets at his disposal. An incoming data transfer will automatically complete a 3 or 6 Liner form and populate it with the target data and a suggested weapon and firing solution.
 
-For detailed instructions on the individual modules and their use, please check out the wiki.
+For detailed instructions on the individual modules and their use, please check out the relevant pages on the sidebar.
