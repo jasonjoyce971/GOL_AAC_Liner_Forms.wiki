@@ -18,4 +18,4 @@ Once you are happy with the CAS data, pressing the confirm button will send the 
 
 The readout page takes the data entered before and displays it in a much more readable manner. This removes the need for the traditional pen and paper and is more eco-friendly.
 
-The 3 liner can also be broadcast electronically through the data transfer system.
+The 3 liner can also be broadcast electronically through the data transfer system which will automatically populate the readout page. This can be combined with the CAS Assistant to show valid weapon types from your current payload to fulfil the task.
